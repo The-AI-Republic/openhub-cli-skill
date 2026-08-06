@@ -1,0 +1,4 @@
+interface:
+  display_name: "OpenHub CLI"
+  short_description: "Install and operate OpenHub app tools"
+  default_prompt: "Use $openhub-cli to install, authenticate, and operate the OpenHub CLI safely."
